@@ -27,3 +27,8 @@ dl {
 p {
   color: rgb(20, 255, 196);
 }
+
+h2 {
+  text-align: center;
+  color: wheat;
+}
