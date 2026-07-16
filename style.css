@@ -1,0 +1,29 @@
+header {
+  background-color: darkorange;
+  text-align: center;
+  padding: 4px;
+  color: black;
+}
+
+main {
+  background-color: darkolivegreen;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+footer {
+  text-align: center;
+  background-color: purple;
+  padding: 15px;
+  color: white;
+}
+
+dl {
+  padding: 10px;
+}
+
+p {
+  color: rgb(20, 255, 196);
+}
